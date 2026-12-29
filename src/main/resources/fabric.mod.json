@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "storageesp",
+  "version": "${version}",
+  "name": "Storage ESP",
+  "description": "Highlights every block and entity that can hold items.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.storageesp.StorageEspClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
